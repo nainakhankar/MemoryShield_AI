@@ -27,3 +27,30 @@ dist/
 logs/
 tmp/
 evaluation/results/
+# Local Phase F restricted-agent credentials (generated only for memoryshield_test).
+backend/.phase_f_agent_credentials.json
+# Secrets / local credentials (anywhere in repo)
+**/.phase_f_*_credentials.json
+**/.step4_demo_*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Backups / accidental files
+*.before_trust
+*.f6_backup
+*.bak
+*.log
+
+# Python / IDE extras
+venv/
+.mypy_cache/
+*.egg-info/
+.idea/
+.vscode/
+
+# Personal documents (remove this line if you want them public)
+certificates/*.pdf
+# CI temporarily disabled
+.github/

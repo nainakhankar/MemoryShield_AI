@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:720px;overflow:hidden}
+body{font-family:"Segoe UI",system-ui,sans-serif;color:#fff;
+  background:radial-gradient(circle at 78% 40%,#3b2a7a 0%,#1a1530 45%,#0d0b17 100%);position:relative}
+.grid{position:absolute;inset:0;background-image:radial-gradient(#ffffff14 1.5px,transparent 1.5px);background-size:28px 28px}
+.shot{position:absolute;left:640px;top:130px;width:840px;height:300px;border-radius:18px;overflow:hidden;
+  box-shadow:0 30px 80px #000c,0 0 0 3px #a78bfa88;transform:perspective(1400px) rotateY(-14deg) rotateZ(-2deg)}
+.shot img{position:absolute;width:1200px;left:-272px;top:-300px}
+.left{position:absolute;left:64px;top:56px;width:640px}
+.brand{display:flex;align-items:center;gap:14px;font-size:34px;font-weight:700}
+.brand svg{width:50px;height:50px}
+.tag{font-size:20px;font-weight:700;background:#a78bfa;color:#1a1530;padding:2px 10px;border-radius:8px}
+h1{margin-top:34px;font-size:112px;line-height:.92;font-weight:900;letter-spacing:-3px;text-transform:uppercase}
+h1 .red{color:#ff4d6d;text-shadow:0 0 40px #ff4d6d88}
+.sub{margin-top:22px;font-size:42px;font-weight:800;color:#c4b5fd}
+.sub b{color:#5eead4}
+.bad{position:absolute;right:70px;bottom:62px;font-family:Consolas,monospace;font-size:34px;font-weight:700;
+  background:#2a0f17;border:3px solid #ff4d6d;color:#ff8aa0;padding:12px 22px;border-radius:14px;transform:rotate(-4deg);
+  box-shadow:0 10px 40px #ff4d6d55}
+.bad s{text-decoration-thickness:4px}
+.fix{position:absolute;right:120px;bottom:150px;font-family:Consolas,monospace;font-size:30px;font-weight:700;
+  background:#0f2a26;border:3px solid #5eead4;color:#5eead4;padding:10px 20px;border-radius:14px;transform:rotate(3deg);
+  box-shadow:0 10px 40px #5eead455}
+.foot{position:absolute;left:64px;bottom:40px;font-size:30px;font-weight:800;color:#1a1530;background:#5eead4;padding:6px 18px;border-radius:10px}
+</style></head><body>
+<div class="grid"></div>
+<div class="shot"><img src="../screenshots/scene-03-exposure-trace.png"></div>
+<div class="left">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4" stroke="#5eead4"/></svg>
+    MemoryShield <span class="tag">AI</span>
+  </div>
+  <h1>Your AI's<br>memory was<br><span class="red">poisoned</span></h1>
+  <div class="sub">Trace it. Prove it. <b>Reverse it.</b></div>
+</div>
+<div class="fix">✓ restored &amp; signed</div>
+<div class="bad">bank_account: <s>999999</s></div>
+<div class="foot">Built with IBM Bob</div>
+</body></html>
