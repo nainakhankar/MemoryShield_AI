@@ -6,7 +6,7 @@ Forensics and safe recovery for poisoned AI agent memory.
 Built by **Naina Khankar** and **Atharva Karle** for the IBM Bob hackathon. Research prototype, synthetic data only.
 
 ![Contamination trace in the MemoryShield console](submission/screenshots/scene-03-exposure-trace.png)
-
+https://www.youtube.com/watch?v=9Qqh4q9GW4c&t=7s
 ---
 
 ## The problem
